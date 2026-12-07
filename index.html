@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Special Thank You from Abir ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 20px;
+  background: linear-gradient(135deg, #1d1230, #49234d, #a34d75);
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+.card {
+  max-width: 430px;
+  width: 100%;
+  text-align: center;
+  padding: 42px 24px;
+  border: 1px solid #ffffff40;
+  border-radius: 28px;
+  background: #ffffff16;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 50px #0004;
+  animation: appear 1.3s ease;
+  z-index: 2;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.small {
+  letter-spacing: 4px;
+  font-size: 11px;
+  color: #ffd4e6;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 37px;
+  line-height: 1.3;
+  margin: 20px 0;
+  color: #ffe1ee;
+}
+
+.heart {
+  font-size: 52px;
+  animation: beat 1.5s infinite;
+}
+
+@keyframes beat {
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+.message {
+  font-size: 14px;
+  line-height: 2;
+  color: #ffeaf3;
+}
+
+.name {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  line-height: 1.6;
+  color: #ffd1e4;
+  margin: 18px 0;
+}
+
+.line {
+  width: 65px;
+  height: 2px;
+  background: #ffd1e4;
+  margin: 22px auto;
+}
+
+.footer {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #ffd8e9;
+}
+
+.floating {
+  position: absolute;
+  bottom: -30px;
+  animation: floatUp 8s linear forwards;
+  opacity: .7;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="small">A LITTLE MESSAGE FROM</div>
+
+  <div class="heart">💗</div>
+
+  <h1>
+    Thank You<br>
+    Everyone!
+  </h1>
+
+  <div class="line"></div>
+
+  <div class="name">
+    A Special Thank You from Abir ❤️
+  </div>
+
+  <p class="message">
+    With Lots of Love, Gratitude & Appreciation...✨
+  </p>
+
+  <p class="message">
+    Your lovely wishes, blessings and
+    endless love made my birthday
+    truly unforgettable.
+
+    <br><br>
+
+    I feel so lucky to have you all
+    in my life. Thank you for making
+    my day extra special!
+  </p>
+
+  <div class="line"></div>
+
+  <div class="heart">🫶</div>
+
+  <p class="footer">
+    WITH LOVE, ABIR
+  </p>
+
+</div>
+
+<script>
+const emojis = ["💗", "💕", "✨", "🤍", "🌸"];
+
+setInterval(() => {
+  const heart = document.createElement("div");
+
+  heart.className = "floating";
+
+  heart.innerText =
+    emojis[Math.floor(Math.random() * emojis.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+
+  heart.style.fontSize =
+    (15 + Math.random() * 20) + "px";
+
+  heart.style.animationDuration =
+    (5 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 10000);
+
+}, 500);
+</script>
+
+</body>
+</html>
